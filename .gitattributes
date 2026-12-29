@@ -2,3 +2,4 @@ PSD/v6/vtuber_avatar_parts_8192x8192_v6.psd filter=lfs diff=lfs merge=lfs -text
 PSD/v16/vtuber_avatar_parts_8192x8192_v6_fixed_v16.psd filter=lfs diff=lfs merge=lfs -text
 PSD/live2d_ready_v2/vtuber_avatar_parts_8192x8192_v6_live2d_ready_v2.psd filter=lfs diff=lfs merge=lfs -text
 PSD/live2d_ready_v18/vtuber_avatar_parts_8192x8192_v6_live2d_ready_v18(1).zip filter=lfs diff=lfs merge=lfs -text
+PSD/live2d_ready_v23/vtuber_avatar_parts_8192x8192_v6_live2d_ready_v23.zip filter=lfs diff=lfs merge=lfs -text
